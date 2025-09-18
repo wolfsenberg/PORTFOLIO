@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DUNGAO PORTFOLIO</title>
+    <link rel="icon" type="image/x-icon" href="icon_wolfsenberg.ico" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- GOOGLE FONTS LOADING -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- FALLBACK SCRIPT -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        document.fonts.ready.then(function () {
+          document.documentElement.classList.add("fonts-loaded");
+        });
+
+        setTimeout(function () {
+          document.documentElement.classList.add("fonts-loaded");
+        }, 3000);
+      });
+    </script>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+      }
+      .nav-logo,
+      .header h1,
+      .section-title,
+      .experience-content h3,
+      .project-card h3,
+      .skill-category h3,
+      .education-item h3,
+      .achievement-item h3,
+      .certification-item h3,
+      .modal h2 {
+        font-family: Arial, sans-serif;
+      }
+
+      .fonts-loaded body {
+        font-family: "Rajdhani", sans-serif;
+      }
+      .fonts-loaded .nav-logo,
+      .fonts-loaded .header h1,
+      .fonts-loaded .section-title,
+      .fonts-loaded .experience-content h3,
+      .fonts-loaded .project-card h3,
+      .fonts-loaded .skill-category h3,
+      .fonts-loaded .education-item h3,
+      .fonts-loaded .achievement-item h3,
+      .fonts-loaded .certification-item h3,
+      .fonts-loaded .modal h2 {
+        font-family: "Orbitron", monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">GEINEL NIÑO DUNGAO</div>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="#home" class="nav-link">WHO AM I?</a>
+          </li>
+          <li class="nav-item">
+            <a href="#experience" class="nav-link">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a href="#projects" class="nav-link">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a href="#education" class="nav-link">Education</a>
+          </li>
+          <li class="nav-item">
+            <a href="#skills" class="nav-link">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a href="#achievements" class="nav-link">Achievements</a>
+          </li>
+          <li class="nav-item">
+            <a href="#certifications" class="nav-link">Certifications</a>
+          </li>
+        </ul>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header id="home" class="header">
+      <div class="header-content">
+        <div class="profile-image">
+          <img
+            src="DUNGAO_DAFT.png"
+            alt="Geinel Niño A. Dungao"
+            id="profile-img"
+          />
+        </div>
+        <div class="header-text">
+          <div class="subtitle">Hi, I am</div>
+          <h1>GEINEL NIÑO A. DUNGAO</h1>
+          <div class="level-subtitle">
+            IT Student at Polytechnic University of the Philippines
+          </div>
+          <div class="tagline">// Welcome to my portfolio ^___^//</div>
+
+          <div class="social-links">
+            <a
+              href="https://www.linkedin.com/in/geineldungao/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+            <a
+              href="https://github.com/wolfsenberg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+      <h2 class="section-title">EXPERIENCE</h2>
+      <div class="experience-timeline">
+        <div class="experience-item">
+          <div class="experience-content">
+            <h3>Cornersteel Systems Corporation</h3>
+            <div class="position">Full-stack Developer - Intern</div>
+            <div class="period">July 2025 - September 2025</div>
+          </div>
+          <div class="experience-marker"></div>
+        </div>
+
+        <div class="experience-item">
+          <div class="experience-content">
+            <h3>AWS User Group e:Novators Philippines</h3>
+            <div class="position">Member - Office of Creative Services</div>
+            <div class="period">September 2025 - Present</div>
+            <div class="position">Member</div>
+            <div class="period">January 2025 - Present</div>
+          </div>
+          <div class="experience-marker"></div>
+        </div>
+
+        <div class="experience-item">
+          <div class="experience-content">
+            <h3>Datacamp</h3>
+            <div class="position">Scholar</div>
+            <div class="period">January 2025 - Present</div>
+          </div>
+          <div class="experience-marker"></div>
+        </div>
+
+        <div class="experience-item">
+          <div class="experience-content">
+            <h3>PUP Manila Microsoft Student Community</h3>
+            <div class="position">Member - Cloud Computing Department</div>
+            <div class="period">December 2024 - Present</div>
+            <div class="position">Member</div>
+            <div class="period">December 2024 - Present</div>
+          </div>
+          <div class="experience-marker"></div>
+        </div>
+
+        <div class="experience-item">
+          <div class="experience-content">
+            <h3>AWS Cloud Club PUP</h3>
+            <div class="position">Logistics - Operation Office</div>
+            <div class="period">November 2024 - Present</div>
+            <div class="position">
+              Member - Cloud Computing and Infrastructures Team
+            </div>
+            <div class="period">November 2024 - Present</div>
+            <div class="position">Member</div>
+            <div class="period">October 2024 - Present</div>
+          </div>
+          <div class="experience-marker"></div>
+        </div>
+
+        <div class="experience-item">
+          <div class="experience-content">
+            <h3>Google Developer Student Clubs - PUP</h3>
+            <div class="position">
+              Curriculum Analyst - Cloud Solutions Team
+            </div>
+            <div class="period">November 2024 - Present</div>
+            <div class="position">Member</div>
+            <div class="period">October 2024 - Present</div>
+          </div>
+          <div class="experience-marker"></div>
+        </div>
+
+        <div class="experience-item">
+          <div class="experience-content">
+            <h3>Taguig Robotics Team</h3>
+            <div class="position">Member</div>
+            <div class="period">October 2017 - March 2020</div>
+          </div>
+          <div class="experience-marker"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <h2 class="section-title">PROJECTS</h2>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="card-header">
+            <h3>SurroundSense</h3>
+          </div>
+          <div class="tech-stack">
+            <span class="tech-tag">Arduino</span>
+            <span class="tech-tag">C++</span>
+            <span class="tech-tag">Python</span>
+          </div>
+          <p>
+            An Arduino-Python LiDAR Application for Real-Time Surrounding
+            Mapping and Object Detection
+          </p>
+          <span class="tech-tag"> [Solo Project]</span><br /><br />
+          <button class="view-btn" onclick="openModal('modal1')">View</button>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3>Project Zero</h3>
+          </div>
+          <div class="tech-stack">
+            <span class="tech-tag">PHP</span>
+            <span class="tech-tag">Laravel</span>
+            <span class="tech-tag">Tailwind</span>
+            <span class="tech-tag">SQL</span>
+          </div>
+          <p>
+            A Job Listing Site to Take IT Professionals from Zero to Career Hero
+          </p>
+          <span class="tech-tag"> [Solo Project]</span><br /><br />
+          <button class="view-btn" onclick="openModal('modal2')">View</button>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3>Municipal Website of Atimonan, Quezon</h3>
+          </div>
+          <div class="tech-stack">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">Javascript</span>
+            <span class="tech-tag">Google App Script</span>
+            <span class="tech-tag">Firebase</span>
+          </div>
+          <p>
+            An online portal that gives residents and visitors of Atimonan,
+            Quezon easy access to local services, news, announcements, emergency
+            contacts, community updates, and more
+          </p>
+          <span class="tech-tag"> [Team Project (★ I lead this project)]</span
+          ><br /><br />
+          <button class="view-btn" onclick="openModal('modal3')">View</button>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3>Pokemon Finder</h3>
+          </div>
+          <div class="tech-stack">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">Javascript</span>
+          </div>
+          <p>A cute little web app that fetches the Pokémon you search for</p>
+          <span class="tech-tag"> [Solo Project]</span><br /><br />
+          <button class="view-btn" onclick="openModal('modal4')">View</button>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3>Movieboxd</h3>
+          </div>
+          <div class="tech-stack">
+            <span class="tech-tag">PHP</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">SQL</span>
+          </div>
+          <p>
+            A parody project of Letterboxd, focused on testing login and
+            registration
+          </p>
+          <span class="tech-tag"> [Solo Project]</span><br /><br />
+          <button class="view-btn" onclick="openModal('modal5')">View</button>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3>Digital Business Card</h3>
+          </div>
+          <div class="tech-stack">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+          </div>
+          <p>
+            A simple web-based digital business card built with HTML and CSS to
+            showcase my personal information
+          </p>
+          <span class="tech-tag"> [Solo Project]</span><br /><br />
+          <button class="view-btn" onclick="openModal('modal6')">View</button>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3>Meet the Straw Hat Pirates</h3>
+          </div>
+          <div class="tech-stack">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+          </div>
+          <p>
+            A simple wiki-like website built with HTML and CSS, dedicated to
+            showcasing the members of the Straw Hat Pirates from the anime One
+            Piece
+          </p>
+          <span class="tech-tag"> [Solo Project]</span><br /><br />
+          <button class="view-btn" onclick="openModal('modal7')">View</button>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3>
+              Arduino-Based RFID System as an Efficient Tracker of the Students'
+              Report Card
+            </h3>
+          </div>
+          <div class="tech-stack">
+            <span class="tech-tag">Arduino</span>
+          </div>
+          <p>
+            An Arduino-based RFID system that instantly displays students'
+            grades/score on an LCD screen and sends them via SMS to both
+            students and parents using a GSM module
+          </p>
+          <span class="tech-tag"> [Team Project (★ I lead this project)]</span
+          ><br /><br />
+          <button class="view-btn" onclick="openModal('modal8')">View</button>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3>
+              Arduino-Based RFID Technology as an Efficient Way of Passport
+              Verification
+            </h3>
+          </div>
+          <div class="tech-stack">
+            <span class="tech-tag">Arduino</span>
+          </div>
+          <p>
+            An Arduino-based RFID system that speeds up passport verification by
+            allowing passengers to tap their RFID-enabled passport and instantly
+            display their information
+          </p>
+          <span class="tech-tag"> [Team Project (★ I lead this project)]</span
+          ><br /><br />
+          <button class="view-btn" onclick="openModal('modal9')">View</button>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3>Project Yú</h3>
+          </div>
+          <div class="tech-stack">
+            <span class="tech-tag">Arduino</span>
+          </div>
+          <p>
+            An Arduino-Based Robot to Assist Fishermen in Detecting Fish
+            Abundance
+          </p>
+          <span class="tech-tag"> [Team Project]</span><br /><br />
+          <button class="view-btn" onclick="openModal('modal10')">View</button>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <h3>Project Talakinesis</h3>
+          </div>
+          <div class="tech-stack">
+            <span class="tech-tag">Arduino</span>
+          </div>
+          <p>
+            An Arduino-Based Motion Activated Light Source for Energy Efficiency
+          </p>
+          <span class="tech-tag"> [Team Project]</span><br /><br />
+          <button class="view-btn" onclick="openModal('modal11')">View</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <h2 class="section-title">EDUCATION</h2>
+      <div class="education-grid">
+        <div class="education-item">
+          <h3>Polytechnic University of the Philippines</h3>
+          <div class="level">College - Diploma in Information Technology</div>
+          <div class="year">2023 - Present</div>
+        </div>
+
+        <div class="education-item">
+          <h3>
+            Senator Renato "Compañero" Cayetano Memorial Science and Technology
+            High School
+          </h3>
+          <div class="level">Senior High School (STEM)</div>
+          <div class="year">2021 - 2023</div>
+          <div class="year">Graduated with High Honors</div>
+          <div class="level">Junior High School</div>
+          <div class="year">2017 - 2021</div>
+          <div class="year">Graduated with Honors</div>
+        </div>
+
+        <div class="education-item">
+          <h3>Rizal Elementary School</h3>
+          <div class="level">Elementary</div>
+          <div class="year">2011 - 2017</div>
+          <div class="year">Graduated with Honors</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <h2 class="section-title">SKILLS</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>Multimedia</h3>
+          <div class="skill-list">
+            <span class="skill-item">Photography</span>
+            <span class="skill-item">Videography</span>
+            <span class="skill-item">Photo Editing</span>
+            <span class="skill-item">Video Editing</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>Programming</h3>
+          <div class="skill-list">
+            <span class="skill-item">Arduino</span>
+            <span class="skill-item">Python</span>
+            <span class="skill-item">C++</span>
+            <span class="skill-item">C</span>
+            <span class="skill-item">Java</span>
+            <span class="skill-item">HTML</span>
+            <span class="skill-item">CSS</span>
+            <span class="skill-item">JavaScript</span>
+            <span class="skill-item">PHP</span>
+            <span class="skill-item">Laravel</span>
+            <span class="skill-item">Tailwind</span>
+            <span class="skill-item">Postman API</span>
+            <span class="skill-item">SQL</span>
+            <span class="skill-item">Google Apps Script</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>IT & Networking</h3>
+          <div class="skill-list">
+            <span class="skill-item">AWS Cloud Concepts</span>
+            <span class="skill-item">Network Administration</span>
+            <span class="skill-item">Windows Server</span>
+            <span class="skill-item">Computer Networking</span>
+            <span class="skill-item">Hardware Assembly</span>
+            <span class="skill-item">Installation</span>
+            <span class="skill-item">Maintenance</span>
+            <span class="skill-item">Troubleshooting</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>Social Media</h3>
+          <div class="skill-list">
+            <span class="skill-item">Social Media Management</span>
+            <span class="skill-item">Content Strategy</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>Languages</h3>
+          <div class="skill-list">
+            <span class="skill-item">English</span>
+            <span class="skill-item">Filipino</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Achievements Section -->
+    <section id="achievements" class="section">
+      <h2 class="section-title">ACHIEVEMENTS</h2>
+      <div class="achievements-grid">
+        <div class="achievement-item">
+          <h3>2025</h3>
+          <p>
+            ‣ Finished second year with a GPA of 1.22 - Diploma in Information
+            Technology, Polytechnic University of the Philippines
+          </p>
+        </div>
+
+        <div class="achievement-item">
+          <h3>2024</h3>
+          <p>
+            ‣ Finished first year with a GPA of 1.19 - Diploma in Information
+            Technology, Polytechnic University of the Philippines
+          </p>
+        </div>
+
+        <div class="achievement-item">
+          <h3>2023</h3>
+          <p>
+            ‣ Graduated with High Honors - Senior High School (STEM), Sen.
+            Renato "Compañero" Cayetano Memorial Science and Technology High
+            School
+          </p>
+        </div>
+
+        <div class="achievement-item">
+          <h3>2021</h3>
+          <p>
+            ‣ Graduated with Honors - Junior High School, Sen. Renato
+            "Compañero" Cayetano Memorial Science and Technology High School
+          </p>
+        </div>
+
+        <div class="achievement-item">
+          <h3>2019</h3>
+          <p>
+            ‣ Participant -DOST Tagisang Robotics Technical Training and
+            Workshop 2019 <br /><br />
+            ‣ Participant - Tagisang Robotics: Design, Build and Play
+            <br /><br />
+            ‣ 4th Place - Division Science and Technology Fair 2019 - Science
+            Innovation Expo (Team Category) <br /><br />
+            ‣ Participant - 1st Filipino Ideas Expo <br /><br />
+            ‣ Participant - 18th Philippine Robotics Olympiad <br /><br />
+            ‣ 2nd Place - International Robot Olympiad Preliminary 2019 - Robot
+            in Movie (Senior Category) <br /><br />
+            ‣ 3rd Place - FIRA Roboworldcup Philippine Open - Robot Rugby (U19)
+            <br /><br />
+            ‣ 1st Place - Summer Sumo Games and Youth Robotics Competition -
+            Robot in Movie (Senior Category)
+          </p>
+        </div>
+
+        <div class="achievement-item">
+          <h3>2018</h3>
+          <p>
+            ‣ 2nd Place - International Robot Olympiad Pre-Event (Intelligent
+            Machines Contest) 2018 - Robot Farming <br /><br />
+            ‣ Participant - RobOlympix 2018 - Puck Collect Challenge
+            <br /><br />
+            ‣ 2nd Place - MIBF - Manufacturing Technology World - Robotics
+            Competition - Color Sorting <br /><br />
+            ‣ 3rd Place - Summer Sumo Games and Youth Robotics Competition -
+            Robot in Movie (Senior Category) <br /><br />
+            ‣ Participant - International Robot Olympiad 2018 - Robot in Movie
+            (Senior Category)
+          </p>
+        </div>
+
+        <div class="achievement-item">
+          <h3>2017</h3>
+          <p>‣ Graduated with Honors - Elementary, Rizal Elementary School</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+      <h2 class="section-title">CERTIFICATIONS</h2>
+      <div class="certifications-grid">
+        <div class="certification-item">
+          <h3>National Certificate II in Computer Systems Servicing</h3>
+          <div class="issuer">
+            TESDA: Technical Education and Skills Development Authority
+          </div>
+          <div class="year">Credential ID 24131402021182</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Modals -->
+    <!-- Modal 1 - With Gallery -->
+    <div id="modal1" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal1')">&times;</span>
+        <h2>SurroundSense</h2>
+        <div class="modal-tech-stack">
+          <span class="tech-tag">Arduino</span>
+          <span class="tech-tag">C++</span>
+          <span class="tech-tag">Python</span>
+        </div>
+
+        <!-- Image Gallery Section -->
+        <div class="project-gallery has-images" id="gallery1">
+          <div class="gallery-container">
+            <button
+              class="gallery-nav gallery-prev show"
+              onclick="changeImage('gallery1', -1)"
+            >
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="gallery-images">
+              <img
+                src="SURROUNDSENSE/SURROUNDSENSE_WELCOME.png"
+                alt="SurroundSense Welcome Screen"
+                class="gallery-image active"
+              />
+              <img
+                src="SURROUNDSENSE/SURROUNDSENSE2D.png"
+                alt="SurroundSense 2D Mapping"
+                class="gallery-image"
+              />
+              <img
+                src="SURROUNDSENSE/SURROUNDSENSE_TEST.png"
+                alt="SurroundSense Testing"
+                class="gallery-image"
+              />
+              <img
+                src="SURROUNDSENSE/SURROUNDSENSE3D.png"
+                alt="SurroundeSense 3D Mapping"
+                class="gallery-image"
+              />
+            </div>
+            <button
+              class="gallery-nav gallery-next show"
+              onclick="changeImage('gallery1', 1)"
+            >
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <p class="modal-description">
+          SurroundSense is a real-time scanning app that maps nearby
+          surroundings using the TF Mini-S LiDAR and MPU6050 gyro sensor. Acting
+          like a digital pen, the system collects distance and orientation data
+          as you move the device, plotting a map of the environment. You can
+          view the result not just in a 2D radar-style map but also in a 3D
+          wireframe style for a more detailed look. Arduino (C++) manages the
+          hardware control, while Python with Pygame handles data processing and
+          visualization.
+        </p>
+      </div>
+    </div>
+
+    <!-- Modal 2 - With Gallery -->
+    <div id="modal2" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal2')">&times;</span>
+        <h2>Project Zero</h2>
+        <div class="modal-tech-stack">
+          <span class="tech-tag">PHP</span>
+          <span class="tech-tag">Laravel</span>
+          <span class="tech-tag">Tailwind</span>
+          <span class="tech-tag">SQL</span>
+        </div>
+
+        <!-- Image Gallery Section -->
+        <div class="project-gallery has-images" id="gallery2">
+          <div class="gallery-container">
+            <button
+              class="gallery-nav gallery-prev show"
+              onclick="changeImage('gallery2', -1)"
+            >
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="gallery-images">
+              <img
+                src="PROJECT ZERO.png"
+                alt="Project Zero Dashboard"
+                class="gallery-image active"
+              />
+            </div>
+            <button
+              class="gallery-nav gallery-next show"
+              onclick="changeImage('gallery2', 1)"
+            >
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <p class="modal-description">
+          Project Zero is a full-stack job listing platform built with PHP
+          Laravel, styled with Tailwind CSS, and connected to a MySQL database.
+          Made for IT professionals, it links users with companies by finding
+          the right job opportunities that fit their goals, helping them go from
+          zero to career hero.
+        </p>
+      </div>
+    </div>
+
+    <!-- Modal 3 - With Gallery -->
+    <div id="modal3" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal3')">&times;</span>
+        <h2>Municipal Website of Atimonan, Quezon</h2>
+        <div class="modal-tech-stack">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">JavaScript </span>
+          <span class="tech-tag">Google Apps Script</span>
+          <span class="tech-tag">Firebase</span>
+        </div>
+
+        <!-- Image Gallery Section -->
+        <div class="project-gallery has-images" id="gallery3">
+          <div class="gallery-container">
+            <button
+              class="gallery-nav gallery-prev show"
+              onclick="changeImage('gallery3', -1)"
+            >
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="gallery-images">
+              <img
+                src="ATIMONAN/ATIMONAN_LOGIN.png"
+                alt="Atimonan Website Login Page"
+                class="gallery-image active"
+              />
+              <img
+                src="ATIMONAN/ATIMONAN_HOME.png"
+                alt="Atimonan Website Home Page"
+                class="gallery-image"
+              />
+              <img
+                src="ATIMONAN/ATIMONAN_SERVICES.png"
+                alt="Atimonan Website Services Page"
+                class="gallery-image"
+              />
+              <img
+                src="ATIMONAN/ATIMONAN_NEWS.png"
+                alt="aTIMONAN Website News Page"
+                class="gallery-image"
+              />
+              <img
+                src="ATIMONAN/ATIMONAN_ABOUT.png"
+                alt="Atimonan Website About Page"
+                class="gallery-image"
+              />
+              <img
+                src="ATIMONAN/ATIMONAN_CONTACT.png"
+                alt="Atimonan Website Contact Page"
+                class="gallery-image"
+              />
+            </div>
+            <button
+              class="gallery-nav gallery-next show"
+              onclick="changeImage('gallery3', 1)"
+            >
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <p class="modal-description">
+          The Municipal Website of Atimonan, Quezon is a community-focused
+          platform developed by our team to give residents and visitors easy
+          access to local information in one place. The Home page highlights the
+          beauty of Atimonan, showcasing its culture, landmarks, and vibrant
+          community life. The Services section provides access to both barangay
+          and municipal-level assistance, programs, and online transactions,
+          while the News section keeps everyone updated with announcements and
+          events. The About page shares the town's history and introduces its
+          current leaders, and the Contact page lists hotlines and communication
+          channels for emergencies. Guided by the tagline 'Tulong-Tulong sa
+          Asenso, Mamamayan ang Panalo,' this project reflects Atimonan's
+          dedication to progress and its commitment to its people.
+        </p>
+      </div>
+    </div>
+
+    <!-- Modal 4 - With Gallery -->
+    <div id="modal4" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal4')">&times;</span>
+        <h2>Pokemon Finder</h2>
+        <div class="modal-tech-stack">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">JavaScript</span>
+        </div>
+
+        <!-- Image Gallery Section -->
+        <div class="project-gallery has-images" id="gallery4">
+          <div class="gallery-container">
+            <button
+              class="gallery-nav gallery-prev show"
+              onclick="changeImage('gallery4', -1)"
+            >
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="gallery-images">
+              <img
+                src="POKEMON_FINDER.png"
+                alt="Pokemon Finder Dashboard"
+                class="gallery-image active"
+              />
+            </div>
+            <button
+              class="gallery-nav gallery-next show"
+              onclick="changeImage('gallery4', 1)"
+            >
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+        <p class="modal-description">
+          Pokémon Finder is a fun web app I built using HTML, CSS, and
+          JavaScript. It integrates with a Pokémon API to fetch data and display
+          classic pixel-art Pokémon sprites, just like the ones from the
+          original nintendo games. Simply search for a Pokémon, and the app
+          shows its sprite on screen, creating a quick, playful, and nostalgic
+          way to find your favorite Pokémon.
+        </p>
+      </div>
+    </div>
+
+    <!-- Modal 5 - With Gallery -->
+    <div id="modal5" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal5')">&times;</span>
+        <h2>Movieboxd</h2>
+        <div class="modal-tech-stack">
+          <span class="tech-tag">PHP</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">SQL</span>
+        </div>
+
+        <!-- Image Gallery Section -->
+        <div class="project-gallery has-images" id="gallery5">
+          <div class="gallery-container">
+            <button
+              class="gallery-nav gallery-prev show"
+              onclick="changeImage('gallery5', -1)"
+            >
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="gallery-images">
+              <img
+                src="MOVIEBOXD1.png"
+                alt="Movieboxd Login"
+                class="gallery-image active"
+              />
+              <img
+                src="MOVIEBOXD2.png"
+                alt="Movieboxd Login"
+                class="gallery-image active"
+              />
+            </div>
+            <button
+              class="gallery-nav gallery-next show"
+              onclick="changeImage('gallery5', 1)"
+            >
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+        <p class="modal-description">
+          Movieboxd is a parody of Letterboxd that explores user authentication,
+          focusing on login and registration with a MySQL database. It
+          demonstrates how the frontend connects to the backend and manages user
+          data.
+        </p>
+      </div>
+    </div>
+
+    <!-- Modal 6 - With Gallery -->
+    <div id="modal6" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal6')">&times;</span>
+        <h2>Digital Business Card</h2>
+        <div class="modal-tech-stack">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+        </div>
+
+        <!-- Image Gallery Section -->
+        <div class="project-gallery has-images" id="gallery6">
+          <div class="gallery-container">
+            <button
+              class="gallery-nav gallery-prev show"
+              onclick="changeImage('gallery6', -1)"
+            >
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="gallery-images">
+              <img
+                src="BUSINESS_CARD.png"
+                alt="Business Card"
+                class="gallery-image active"
+              />
+            </div>
+            <button
+              class="gallery-nav gallery-next show"
+              onclick="changeImage('gallery6', 1)"
+            >
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+        <p class="modal-description">
+          Digital Business Card is a clean and minimal web profile built with
+          HTML and CSS to showcase my personal information. Inspired by Tyler,
+          The Creator's iconic ID card from Call Me If You Get Lost, it brings a
+          stylish and creative twist to a simple concept.
+        </p>
+      </div>
+    </div>
+
+    <!-- Modal 7 - With Gallery -->
+    <div id="modal7" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal7')">&times;</span>
+        <h2>Meet the Straw Hat Pirates</h2>
+        <div class="modal-tech-stack">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+        </div>
+
+        <!-- Image Gallery Section -->
+        <div class="project-gallery has-images" id="gallery7">
+          <div class="gallery-container">
+            <button
+              class="gallery-nav gallery-prev show"
+              onclick="changeImage('gallery7', -1)"
+            >
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="gallery-images">
+              <img
+                src="STRAWHATS.png"
+                alt="Straw Hat Pirates"
+                class="gallery-image active"
+              />
+            </div>
+            <button
+              class="gallery-nav gallery-next show"
+              onclick="changeImage('gallery7', 1)"
+            >
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+        <p class="modal-description">
+          Meet the Straw Hat Pirates is a wiki-like website built with HTML and
+          CSS, dedicated to featuring the members of the Straw Hat Pirates from
+          the anime One Piece. Each character is displayed on a card styled
+          after their iconic bounty poster, giving the site a fun and immersive
+          design. Clicking 'Learn More' on any card takes users to the
+          character's official One Piece wiki page, making it an interactive and
+          informative way to explore the crew.
+        </p>
+      </div>
+    </div>
+
+    <!-- Modal 8 - With Gallery -->
+    <div id="modal8" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal8')">&times;</span>
+        <h2>
+          Arduino-Based RFID System as an Efficient Tracker of the Students'
+          Report Card
+        </h2>
+        <div class="modal-tech-stack">
+          <span class="tech-tag">Arduino</span>
+        </div>
+
+        <!-- Image Gallery Section -->
+        <div class="project-gallery has-images" id="gallery8">
+          <div class="gallery-container">
+            <button
+              class="gallery-nav gallery-prev show"
+              onclick="changeImage('gallery8', -1)"
+            >
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="gallery-images">
+              <img
+                src="RFID_GRADE.png"
+                alt="RFID Grade System"
+                class="gallery-image active"
+              />
+            </div>
+            <button
+              class="gallery-nav gallery-next show"
+              onclick="changeImage('gallery8', 1)"
+            >
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+        <p class="modal-description">
+          This project is an Arduino-based RFID student tracking system designed
+          to simplify how grades are viewed and shared. When a student taps
+          their RFID card, their grades are instantly shown on an LCD screen for
+          quick access. The system also uses a GSM module to send the results
+          via SMS to both students and parents, ensuring timely updates,
+          promoting transparency, and reducing the need for manual report card
+          distribution.
+        </p>
+      </div>
+    </div>
+
+    <!-- Modal 9 - No Gallery -->
+    <div id="modal9" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal9')">&times;</span>
+        <h2>
+          Arduino-Based RFID Technology as an Efficient Way of Passport
+          Verification
+        </h2>
+        <div class="modal-tech-stack">
+          <span class="tech-tag">Arduino</span>
+        </div>
+        <p class="modal-description">
+          This project introduces an Arduino-based RFID system that
+          revolutionizes passport verification, making the process faster and
+          hassle-free. With just a single tap of an RFID-enabled passport, a
+          passenger's information instantly appears on the screen, eliminating
+          the delays of manual checks. This quick and reliable system not only
+          speeds up verification but also reduces human error and ensures a
+          seamless and efficient passenger flow.
+        </p>
+      </div>
+    </div>
+
+    <!-- Modal 10 - No Gallery -->
+    <div id="modal10" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal10')">&times;</span>
+        <h2>Project Yú</h2>
+        <div class="modal-tech-stack">
+          <span class="tech-tag">Arduino</span>
+        </div>
+        <p class="modal-description">
+          Project Yú is an Arduino-based robot designed to assist fishermen in
+          locating areas with higher fish abundance. The name "Yú," taken from
+          the Chinese word for "fish," perfectly represents its purpose. Powered
+          by a solar panel that charges its onboard battery, it can operate
+          sustainably even during long fishing trips. The system uses a
+          submerged pH level sensor to measure water conditions and a GSM module
+          to send real-time updates directly to fishermen. Since higher pH
+          levels often indicate fewer fish, Project Yu helps fishermen focus on
+          the most promising spots, saving time, fuel, and effort while
+          encouraging efficient and eco-friendly fishing practices.
+        </p>
+        <div class="modal-tech-stack">
+          <span class="tech-tag">
+            ★ We presented this project in Division Science and Technology Fair
+            2019 - Science Innovation Expo ★
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 11 - No Gallery -->
+    <div id="modal11" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal11')">&times;</span>
+        <h2>Project Talakinesis</h2>
+        <div class="modal-tech-stack">
+          <span class="tech-tag">Arduino</span>
+        </div>
+        <p class="modal-description">
+          Project Talakinesis is an Arduino-based motion-activated lighting
+          system designed to promote efficient energy use. Its name comes from
+          "Tala" meaning "stars" and "kinesis" meaning "movement," symbolizing
+          light that responds to motion. Using a PIR motion sensor, the system
+          detects movement and automatically turns on a light only when needed.
+          For testing and demonstration, we set up a small enclosed dark space
+          where users can move their hand to trigger the light, simulating how
+          it would work in real settings. This project demonstrates how simple
+          innovations can make lighting smarter and energy use more efficient.
+        </p>
+        <div class="modal-tech-stack">
+          <span class="tech-tag">
+            ★ We presented this project in 1st Filipino Ideas Expo (2019)
+            ★</span
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-quote">
+          <p>"Being a generalist isn't a weakness—it's the reason I lead."</p>
+        </div>
+        <div class="footer-links">
+          <span class="username">@wolfsenberg</span>
+          <a
+            href="https://www.linkedin.com/in/geineldungao/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link"
+            aria-label="LinkedIn"
+          >
+            <i class="fab fa-linkedin"></i>
+          </a>
+
+          <a
+            href="https://github.com/wolfsenberg"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link"
+            aria-label="GitHub"
+          >
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
